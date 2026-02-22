@@ -1,0 +1,88 @@
+import { Product } from "../types/product";
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: "iPhone 15 Pro",
+    description: "Latest Apple iPhone with A17 chip.",
+    price: 1200,
+    image: "https://via.placeholder.com/200x150?text=iPhone+15+Pro",
+  },
+  {
+    id: 2,
+    name: "Samsung Galaxy S24",
+    description: "Flagship Samsung phone with advanced features.",
+    price: 1100,
+    image: "https://via.placeholder.com/200x150?text=Galaxy+S24",
+  },
+  {
+    id: 3,
+    name: "Sony Bravia 55'' TV",
+    description: "4K Ultra HD Smart TV with HDR.",
+    price: 1500,
+    image: "https://via.placeholder.com/200x150?text=Sony+Bravia+TV",
+  },
+  {
+    id: 4,
+    name: "MacBook Air M3",
+    description: "Powerful and lightweight laptop with M3 chip.",
+    price: 1600,
+    image: "https://via.placeholder.com/200x150?text=MacBook+Air+M3",
+  },
+  {
+    id: 5,
+    name: "iPhone 15 Pro",
+    description: "Latest Apple iPhone with A17 chip.",
+    price: 1200,
+    image: "https://via.placeholder.com/200x150?text=iPhone+15+Pro",
+  },
+  {
+    id: 6,
+    name: "Samsung Galaxy S24",
+    description: "Flagship Samsung phone with advanced features.",
+    price: 1100,
+    image: "https://via.placeholder.com/200x150?text=Galaxy+S24",
+  },
+  {
+    id: 7,
+    name: "Sony Bravia 55'' TV",
+    description: "4K Ultra HD Smart TV with HDR.",
+    price: 1500,
+    image: "https://via.placeholder.com/200x150?text=Sony+Bravia+TV",
+  },
+  {
+    id: 8,
+    name: "MacBook Air M3",
+    description: "Powerful and lightweight laptop with M3 chip.",
+    price: 1600,
+    image: "https://via.placeholder.com/200x150?text=MacBook+Air+M3",
+  },
+  {
+    id: 9,
+    name: "iPhone 15 Pro",
+    description: "Latest Apple iPhone with A17 chip.",
+    price: 1200,
+    image: "https://via.placeholder.com/200x150?text=iPhone+15+Pro",
+  },
+  {
+    id: 10,
+    name: "Samsung Galaxy S24",
+    description: "Flagship Samsung phone with advanced features.",
+    price: 1100,
+    image: "https://via.placeholder.com/200x150?text=Galaxy+S24",
+  },
+  {
+    id: 11,
+    name: "Sony Bravia 55'' TV",
+    description: "4K Ultra HD Smart TV with HDR.",
+    price: 1500,
+    image: "https://via.placeholder.com/200x150?text=Sony+Bravia+TV",
+  },
+  {
+    id: 12,
+    name: "MacBook Air M3",
+    description: "Powerful and lightweight laptop with M3 chip.",
+    price: 1600,
+    image: "https://via.placeholder.com/200x150?text=MacBook+Air+M3",
+  },
+];
